@@ -1,0 +1,7 @@
+[
+  {"id":1,"name":"Electronic","slug":"electronic"},
+  {"id":2,"name":"Jazz","slug":"jazz"},
+  {"id":3,"name":"Pop","slug":"pop"},
+  {"id":4,"name":"Metal","slug":"metal"},
+  {"id":5,"name":"Lo-Fi","slug":"lofi"}
+]

@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">MusicStream</string>
+
+    <!-- Navigation -->
+    <string name="nav_tracks">Треки</string>
+    <string name="nav_playlists">Плейлисти</string>
+    <string name="nav_profile">Профіль</string>
+
+    <!-- Tracks -->
+    <string name="tracks_title">Треки</string>
+    <string name="search_hint">Пошук за назвою, виконавцем, альбомом…</string>
+    <string name="genre_all">Всі жанри</string>
+    <string name="genre_pop">Поп</string>
+    <string name="genre_rock">Рок</string>
+    <string name="genre_jazz">Джаз</string>
+    <string name="genre_electronic">Електронна</string>
+    <string name="genre_classical">Класична</string>
+    <string name="no_tracks">Треків не знайдено</string>
+
+    <!-- Player -->
+    <string name="player_title">Програвач</string>
+    <string name="btn_play">▶</string>
+    <string name="btn_pause">⏸</string>
+    <string name="add_to_playlist">До плейлиста</string>
+    <string name="show_reviews">Відгуки</string>
+
+    <!-- Playlists -->
+    <string name="playlists_title">Плейлисти</string>
+    <string name="playlist_name_hint">Назва плейлиста</string>
+    <string name="btn_create">Створити</string>
+    <string name="no_playlists">Плейлистів ще немає</string>
+    <string name="playlist_empty">Плейлист порожній</string>
+    <string name="playlist_delete_confirm">Видалити плейлист?</string>
+
+    <!-- Profile / Auth -->
+    <string name="login_title">Вхід</string>
+    <string name="register_title">Реєстрація</string>
+    <string name="tab_login">Вхід</string>
+    <string name="tab_register">Реєстрація</string>
+    <string name="hint_username">Ім\'я користувача</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_bio">Про себе</string>
+    <string name="btn_login">Увійти</string>
+    <string name="btn_register">Зареєструватися</string>
+    <string name="btn_edit_profile">Редагувати профіль</string>
+    <string name="btn_save">Зберегти</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="btn_logout">Вийти</string>
+    <string name="no_bio">Біо не вказано</string>
+    <string name="profile_saved">Профіль оновлено!</string>
+    <string name="error_fields_required">Заповніть всі поля</string>
+    <string name="error_user_exists">Користувач вже існує</string>
+    <string name="error_wrong_credentials">Невірний email або пароль</string>
+    <string name="register_success">Реєстрація успішна! Увійдіть.</string>
+    <string name="login_required">Спочатку увійдіть до системи</string>
+
+    <!-- Reviews -->
+    <string name="reviews_title">Відгуки</string>
+    <string name="review_hint">Ваш відгук…</string>
+    <string name="btn_submit_review">Залишити відгук</string>
+    <string name="no_reviews">Відгуків ще немає</string>
+    <string name="rating_label">Оцінка:</string>
+    <string name="track_added_to_playlist">Трек додано до плейлиста!</string>
+    <string name="select_track_first">Спочатку оберіть трек</string>
+</resources>
